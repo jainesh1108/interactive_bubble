@@ -1,0 +1,9 @@
+span {
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+}
+#bubble_chart {
+  height: 80vh;
+  object-fit: scale-down;
+}
